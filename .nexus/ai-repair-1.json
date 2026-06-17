@@ -1,0 +1,8 @@
+{
+  "attempt": 1,
+  "model": "gpt-5.5",
+  "applied": [
+    "components/VideoModal.tsx"
+  ],
+  "repairedAt": "2026-06-16T20:55:24.200Z"
+}
